@@ -4,11 +4,11 @@
 export const widgets = [
   {
     name: 'Weibo',
-    version: '2.4.3',
+    version: '2.5.0',
     icon: 'whatshot',
     intro: '微博热搜小组件',
     files: [
-      'https://cdn.jsdelivr.net/gh/Honye/scriptable-scripts@16c09bee3ce2963ca78f163ebc17801930e28d8a/dist/Weibo.js',
+      'https://cdn.jsdelivr.net/gh/Honye/scriptable-scripts@cc09e14d4a05220a67477654e4efa7095cdbb8fc/dist/Weibo.js',
     ],
     snapshots: [
       'https://cdn.jsdelivr.net/gh/Honye/scriptable-scripts@master/docs/assets/Weibo_1.jpg',
